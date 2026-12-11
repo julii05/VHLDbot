@@ -1,0 +1,36 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Dec 11 10:24:37 2026
+# Process ID         : 10916
+# Current directory  : C:/Users/julia/OneDrive/Dokumente/GitHub/VHLDbot/VHDLbot
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent32204 C:\Users\julia\OneDrive\Dokumente\GitHub\VHLDbot\VHDLbot\VHDLbot.xpr
+# Log file           : C:/Users/julia/OneDrive/Dokumente/GitHub/VHLDbot/VHDLbot/vivado.log
+# Journal file       : C:/Users/julia/OneDrive/Dokumente/GitHub/VHLDbot/VHDLbot\vivado.jou
+# Running On         : Asus_Juliana
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 7735U with Radeon Graphics         
+# CPU Frequency      : 2695 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 16372 MB
+# Swap memory        : 13421 MB
+# Total Virtual      : 29794 MB
+# Available Virtual  : 11628 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/julia/OneDrive/Dokumente/GitHub/VHLDbot/VHDLbot/VHDLbot.xpr
+update_compile_order -fileset sources_1
+reset_project
+update_compile_order -fileset sources_1
+add_files -norecurse C:/Users/julia/OneDrive/Dokumente/GitHub/VHLDbot/VHDLbot/VHDLbot.srcs/sources_1/new/DoorDecoder.vhd
+update_compile_order -fileset sources_1
+remove_files  C:/Users/julia/OneDrive/Dokumente/GitHub/VHLDbot/VHDLbot/VHDLbot.srcs/sources_1/new/fsm.vhd
+remove_files  C:/Users/julia/OneDrive/Dokumente/GitHub/VHLDbot/VHDLbot/VHDLbot.srcs/sources_1/new/fsm.vhd
+file delete -force C:/Users/julia/OneDrive/Dokumente/GitHub/VHLDbot/VHDLbot/VHDLbot.srcs/sources_1/new/fsm.vhd
+close [ open C:/Users/julia/OneDrive/Dokumente/GitHub/VHLDbot/VHDLbot/VHDLbot.srcs/sources_1/new/fsm_ascensor.vhd w ]
+add_files C:/Users/julia/OneDrive/Dokumente/GitHub/VHLDbot/VHDLbot/VHDLbot.srcs/sources_1/new/fsm_ascensor.vhd
+update_compile_order -fileset sources_1

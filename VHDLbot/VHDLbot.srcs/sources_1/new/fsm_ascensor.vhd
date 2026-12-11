@@ -2,9 +2,9 @@
 -- Company: 
 -- Engineer: 
 -- 
--- Create Date: 08.12.2026 00:26:54
+-- Create Date: 11.12.2026 10:35:31
 -- Design Name: 
--- Module Name: fsm - Behavioral
+-- Module Name: fsm_ascensor - Behavioral
 -- Project Name: 
 -- Target Devices: 
 -- Tool Versions: 
@@ -31,11 +31,11 @@ use IEEE.STD_LOGIC_1164.ALL;
 --library UNISIM;
 --use UNISIM.VComponents.all;
 
-entity fsm is
+entity fsm_ascensor is
 --  Port ( );
-end fsm;
+end fsm_ascensor;
 
-architecture Behavioral of fsm is
+architecture Behavioral of fsm_ascensor is
 
 begin
 

@@ -32,7 +32,19 @@ use IEEE.STD_LOGIC_1164.ALL;
 --use UNISIM.VComponents.all;
 
 entity fsm_ascensor is
---  Port ( );
+  Port ( 
+    ACCION_SUBIR: in std_logic;
+    ACCION_BAJAR: in std_logic;
+    ACCION_QUIETO: in std_logic;
+    PUERTA_ABIERTA: in std_logic;     -- puerta cerrada y abierta no van en la misma variable porque cuando se está abiendo y cerrando la puerta, no se sabría
+    PUERTA_CERRADA: in std_logic; 
+    
+    
+    ORDEN_CERRAR: out std_logic;
+    ORDEN_ABRIR: out std_logic;
+    ORDEN_SUBIR: out std_logic;
+    ORDEN_BAJAR: out std_logic
+  );
 end fsm_ascensor;
 
 architecture Behavioral of fsm_ascensor is

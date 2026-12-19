@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_cola_fifo_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="tb_cola_fifo" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,038.001 ns"></ZoomEndTime>
+      <Cursor1Time time="605.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="340"></NameColumnWidth>
+      <ValueColumnWidth column_width="155"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="15" />
+   <wvobject fp_name="/tb_cola_fifo/CLK" type="logic">
+      <obj_property name="ElementShortName">CLK</obj_property>
+      <obj_property name="ObjectShortName">CLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/RESET" type="logic">
+      <obj_property name="ElementShortName">RESET</obj_property>
+      <obj_property name="ObjectShortName">RESET</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/PUSH" type="logic">
+      <obj_property name="ElementShortName">PUSH</obj_property>
+      <obj_property name="ObjectShortName">PUSH</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/PISO_IN" type="array">
+      <obj_property name="ElementShortName">PISO_IN[1:0]</obj_property>
+      <obj_property name="ObjectShortName">PISO_IN[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/PISO_ACTUAL" type="array">
+      <obj_property name="ElementShortName">PISO_ACTUAL[1:0]</obj_property>
+      <obj_property name="ObjectShortName">PISO_ACTUAL[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/POP" type="logic">
+      <obj_property name="ElementShortName">POP</obj_property>
+      <obj_property name="ObjectShortName">POP</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/PISO_DESTINO" type="array">
+      <obj_property name="ElementShortName">PISO_DESTINO[1:0]</obj_property>
+      <obj_property name="ObjectShortName">PISO_DESTINO[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/COLA_VACIA" type="logic">
+      <obj_property name="ElementShortName">COLA_VACIA</obj_property>
+      <obj_property name="ObjectShortName">COLA_VACIA</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/COLA_LLENA" type="logic">
+      <obj_property name="ElementShortName">COLA_LLENA</obj_property>
+      <obj_property name="ObjectShortName">COLA_LLENA</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/TbClock" type="logic">
+      <obj_property name="ElementShortName">TbClock</obj_property>
+      <obj_property name="ObjectShortName">TbClock</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/TbSimEnded" type="logic">
+      <obj_property name="ElementShortName">TbSimEnded</obj_property>
+      <obj_property name="ObjectShortName">TbSimEnded</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/TbPeriod" type="other">
+      <obj_property name="ElementShortName">TbPeriod</obj_property>
+      <obj_property name="ObjectShortName">TbPeriod</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/dut/wr_ptr" type="array">
+      <obj_property name="ElementShortName">wr_ptr[1:0]</obj_property>
+      <obj_property name="ObjectShortName">wr_ptr[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/dut/rd_ptr" type="array">
+      <obj_property name="ElementShortName">rd_ptr[1:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_ptr[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_cola_fifo/dut/contador" type="array">
+      <obj_property name="ElementShortName">contador[2:0]</obj_property>
+      <obj_property name="ObjectShortName">contador[2:0]</obj_property>
+   </wvobject>
+</wave_config>

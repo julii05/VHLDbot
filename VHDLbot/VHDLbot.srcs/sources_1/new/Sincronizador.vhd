@@ -1,3 +1,18 @@
+----------------------------------------------------------------------------------
+-- Project Name: Ascensor FPGA
+-- Company: Equipo Paquetes
+-- Engineer: Álvaro Pérez
+-- 
+-- File Name: SYNCHRNZR
+-- Create Date: 19/12/2026
+-- Target Devices: Xilinx Artix-7 Nexys 4 DDR
+-- Tool Version: Vivado 2026.1
+-- Description: Sincronizador genérico de doble flip-flop por entrada para
+--              adaptar señales externas asíncronas al reloj de 100 MHz y
+--              reducir el riesgo de metaestabilidad antes del antirrebote y
+--              el detector de flanco.
+----------------------------------------------------------------------------------
+
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 entity sincronizador is

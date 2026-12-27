@@ -1,21 +1,16 @@
 ----------------------------------------------------------------------------------
--- Company: 
--- Engineer: 
+-- Project Name: Ascensor FPGA
+-- Company: Equipo Paquetes
+-- Engineer: Juliana Rodríguez
 -- 
--- Create Date: 12.12.2026 17:56:01
--- Design Name: 
--- Module Name: comparador_pisos - Behavioral
--- Project Name: 
--- Target Devices: 
--- Tool Versions: 
--- Description: 
--- 
--- Dependencies: 
--- 
--- Revision:
--- Revision 0.01 - File Created
--- Additional Comments:
--- 
+-- File Name: FMS_ASCENSOR
+-- Create Date: 13/12/2026
+-- Target Devices: Xilinx Artix-7 Nexys 4 DDR
+-- Tool Version: Vivado 2026.1
+-- Description:  
+--              
+--              
+--              
 ----------------------------------------------------------------------------------
 
 

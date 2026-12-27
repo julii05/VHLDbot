@@ -4,7 +4,7 @@
 -- Engineer: Álvaro Pérez
 -- 
 -- File Name: FSM_CABINA
--- Create Date: 19/12/2026
+-- Create Date: 27/12/2026
 -- Target Devices: Xilinx Artix-7 Nexys 4 DDR
 -- Tool Version: Vivado 2026.1
 -- Description: Máquina de estados de Moore que controla la puerta de la cabina

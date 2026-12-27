@@ -1,3 +1,24 @@
+----------------------------------------------------------------------------------
+-- Project Name: Ascensor FPGA
+-- Company: Equipo Paquetes
+-- Engineer: Álvaro Pérez
+-- 
+-- File Name: DOOR_DECODER
+-- Create Date: 9/12/2026
+-- Target Devices: Xilinx Artix-7 Nexys 4 DDR
+-- Tool Version: Vivado 2026.1
+-- Description:  
+--              Decodificador combinacional que convierte la posición de la puerta
+--              (salida del contador de la cabina) en la fila de LEDs de la placa.
+--              Posición 0 = puerta cerrada: todos los LEDs encendidos.
+--              Cada paso de apertura apaga una pareja de LEDs, empezando por los
+--              dos centrales y avanzando hacia los extremos.
+--              Posición N_LEDS/2 = puerta abierta: todos los LEDs apagados.
+--              Al cerrar, el recorrido es el inverso.
+--              Genérico N_LEDS (par): permite cambiar el número de LEDs sin
+--              modificar el código. Con 16 LEDs hay 8 pasos de apertura.
+----------------------------------------------------------------------------------
+
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 use IEEE.NUMERIC_STD.ALL;

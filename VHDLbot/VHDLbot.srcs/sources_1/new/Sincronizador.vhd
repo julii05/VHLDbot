@@ -3,7 +3,7 @@
 -- Company: Equipo Paquetes
 -- Engineer: Álvaro Pérez
 -- 
--- File Name: SYNCHRNZR
+-- File Name: SINCRONIZADOR
 -- Create Date: 19/12/2026
 -- Target Devices: Xilinx Artix-7 Nexys 4 DDR
 -- Tool Version: Vivado 2026.1
